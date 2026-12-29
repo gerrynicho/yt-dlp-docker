@@ -1,0 +1,7 @@
+name: yt-dl   # fixed, because "dl list" finds containers by this project name
+services:
+  yt-dlp:
+    build: .
+    image: yt-dlp-py311
+    volumes:
+      - ..:/downloads
